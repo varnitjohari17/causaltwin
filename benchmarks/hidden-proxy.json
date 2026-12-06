@@ -1,0 +1,474 @@
+{
+  "seed": 7,
+  "quarantined": [
+    "vibration",
+    "wear"
+  ],
+  "ambiguous": true,
+  "audit": [
+    {
+      "actuation": "damper",
+      "sensor": "wear",
+      "delta": [
+        -0.22045083305929652,
+        -0.22617583122089985,
+        -0.2147258348976932
+      ],
+      "endpoint_difference": [
+        0.00790395801347285,
+        -0.024184096238382108,
+        0.03999201226532781
+      ],
+      "equivalent": true,
+      "margin": 0.07,
+      "treated": 487,
+      "controls": 8609
+    },
+    {
+      "actuation": "damper",
+      "sensor": "vibration",
+      "delta": [
+        -0.29924397673787456,
+        -0.31148131392984296,
+        -0.28700663954590616
+      ],
+      "endpoint_difference": [
+        0.00790395801347285,
+        -0.024184096238382108,
+        0.03999201226532781
+      ],
+      "equivalent": true,
+      "margin": 0.07,
+      "treated": 487,
+      "controls": 8609
+    }
+  ],
+  "metrics": {
+    "detector": {
+      "calibration": "Platt on rank average",
+      "single_all": {
+        "pr_auc": 0.775786625090106,
+        "brier": 0.27780203744185117,
+        "prevalence": 0.6383744855967078,
+        "rows": 3888
+      },
+      "rank_average_calibrated": {
+        "pr_auc": 0.7826311905176415,
+        "brier": 0.3425250140333013,
+        "prevalence": 0.6383744855967078,
+        "rows": 3888
+      },
+      "logistic_stack": {
+        "pr_auc": 0.607820172204443,
+        "brier": 0.33962239614975276,
+        "prevalence": 0.6383744855967078,
+        "rows": 3888
+      },
+      "delayed_pass": {
+        "first": {
+          "pr_auc": 0.8791617090768855,
+          "brier": 0.38182838885619025,
+          "prevalence": 0.7616352201257862,
+          "rows": 1590
+        },
+        "refreshed": {
+          "pr_auc": 0.7758702381859095,
+          "brier": 0.3565923042567245,
+          "prevalence": 0.7616352201257862,
+          "rows": 1590
+        },
+        "matured_rows": 1578
+      }
+    },
+    "discovery": {
+      "decoy_gate": {
+        "precision": 0.7272727272727273,
+        "recall": 0.5714285714285714,
+        "reported": 11,
+        "true_positive": 8,
+        "truth_count": 14,
+        "missed": [
+          [
+            "lube",
+            "wear"
+          ],
+          [
+            "rpm",
+            "vibration"
+          ],
+          [
+            "rpm",
+            "wear"
+          ],
+          [
+            "temp",
+            "coolant"
+          ],
+          [
+            "wear",
+            "failure"
+          ],
+          [
+            "wear",
+            "vibration"
+          ]
+        ],
+        "false_edges": [
+          [
+            "current",
+            "rpm"
+          ],
+          [
+            "damper",
+            "wear"
+          ],
+          [
+            "temp",
+            "failure"
+          ]
+        ]
+      },
+      "correlation": {
+        "precision": 0.38461538461538464,
+        "recall": 0.7142857142857143,
+        "reported": 26,
+        "true_positive": 10,
+        "truth_count": 14,
+        "missed": [
+          [
+            "damper",
+            "vibration"
+          ],
+          [
+            "load",
+            "rpm"
+          ],
+          [
+            "lube",
+            "wear"
+          ],
+          [
+            "wear",
+            "failure"
+          ]
+        ],
+        "false_edges": [
+          [
+            "current",
+            "load"
+          ],
+          [
+            "current",
+            "rpm"
+          ],
+          [
+            "current",
+            "temp"
+          ],
+          [
+            "current",
+            "vibration"
+          ],
+          [
+            "current",
+            "wear"
+          ],
+          [
+            "temp",
+            "current"
+          ],
+          [
+            "temp",
+            "load"
+          ],
+          [
+            "temp",
+            "rpm"
+          ],
+          [
+            "temp",
+            "vibration"
+          ],
+          [
+            "vibration",
+            "current"
+          ],
+          [
+            "vibration",
+            "rpm"
+          ],
+          [
+            "vibration",
+            "temp"
+          ],
+          [
+            "vibration",
+            "wear"
+          ],
+          [
+            "wear",
+            "current"
+          ],
+          [
+            "wear",
+            "rpm"
+          ],
+          [
+            "wear",
+            "temp"
+          ]
+        ]
+      },
+      "lagged_lasso": {
+        "precision": 0.2708333333333333,
+        "recall": 0.9285714285714286,
+        "reported": 48,
+        "true_positive": 13,
+        "truth_count": 14,
+        "missed": [
+          [
+            "damper",
+            "vibration"
+          ]
+        ],
+        "false_edges": [
+          [
+            "coolant",
+            "current"
+          ],
+          [
+            "coolant",
+            "load"
+          ],
+          [
+            "coolant",
+            "rpm"
+          ],
+          [
+            "current",
+            "coolant"
+          ],
+          [
+            "current",
+            "load"
+          ],
+          [
+            "current",
+            "rpm"
+          ],
+          [
+            "current",
+            "temp"
+          ],
+          [
+            "current",
+            "vibration"
+          ],
+          [
+            "current",
+            "wear"
+          ],
+          [
+            "load",
+            "coolant"
+          ],
+          [
+            "load",
+            "lube"
+          ],
+          [
+            "load",
+            "noise"
+          ],
+          [
+            "lube",
+            "failure"
+          ],
+          [
+            "lube",
+            "load"
+          ],
+          [
+            "lube",
+            "vibration"
+          ],
+          [
+            "noise",
+            "load"
+          ],
+          [
+            "rpm",
+            "coolant"
+          ],
+          [
+            "rpm",
+            "load"
+          ],
+          [
+            "rpm",
+            "lube"
+          ],
+          [
+            "rpm",
+            "noise"
+          ],
+          [
+            "temp",
+            "current"
+          ],
+          [
+            "temp",
+            "failure"
+          ],
+          [
+            "temp",
+            "load"
+          ],
+          [
+            "temp",
+            "noise"
+          ],
+          [
+            "temp",
+            "rpm"
+          ],
+          [
+            "temp",
+            "vibration"
+          ],
+          [
+            "vibration",
+            "coolant"
+          ],
+          [
+            "vibration",
+            "lube"
+          ],
+          [
+            "vibration",
+            "rpm"
+          ],
+          [
+            "vibration",
+            "temp"
+          ],
+          [
+            "vibration",
+            "wear"
+          ],
+          [
+            "wear",
+            "coolant"
+          ],
+          [
+            "wear",
+            "load"
+          ],
+          [
+            "wear",
+            "lube"
+          ],
+          [
+            "wear",
+            "temp"
+          ]
+        ]
+      }
+    },
+    "policy": {
+      "incidents": [
+        {
+          "id": "M-05-3071",
+          "twin": 0.2566666666666667,
+          "naive": -0.11666666666666659,
+          "best": 0.2566666666666667,
+          "spearman": 0.7965657691613717
+        },
+        {
+          "id": "M-04-3063",
+          "twin": 0.09666666666666668,
+          "naive": 0.0,
+          "best": 0.31333333333333335,
+          "spearman": 0.6191105106182175
+        },
+        {
+          "id": "M-03-3028",
+          "twin": -0.006666666666666599,
+          "naive": 0.0,
+          "best": 0.056666666666666754,
+          "spearman": 0.5948835798746748
+        },
+        {
+          "id": "M-06-3043",
+          "twin": 0.14,
+          "naive": -0.010000000000000009,
+          "best": 0.4666666666666667,
+          "spearman": 0.5287783120089316
+        },
+        {
+          "id": "M-02-3078",
+          "twin": 0.36,
+          "naive": 0.30333333333333334,
+          "best": 0.7033333333333334,
+          "spearman": 0.2748513154208225
+        }
+      ],
+      "claims": 3,
+      "verified_claims": 1,
+      "effect_coverage": 0.9863636363636363,
+      "abstentions": 5,
+      "mean_gain": {
+        "twin": 0.16933333333333336,
+        "naive": 0.03533333333333335,
+        "best": 0.3593333333333334
+      }
+    }
+  },
+  "decisions": [
+    {
+      "action": null,
+      "candidate": "a07",
+      "budget_best": "a10",
+      "target_met": true,
+      "gain": 0.28800082678684547,
+      "abstained": true,
+      "reason": "An intervention changed a proxy. Resolve hidden-state ambiguity first."
+    },
+    {
+      "action": null,
+      "candidate": "a08",
+      "budget_best": "a10",
+      "target_met": true,
+      "gain": 0.34438601549151204,
+      "abstained": true,
+      "reason": "An intervention changed a proxy. Resolve hidden-state ambiguity first."
+    },
+    {
+      "action": null,
+      "candidate": "a10",
+      "budget_best": "a10",
+      "target_met": false,
+      "gain": 0.1143386238454066,
+      "abstained": true,
+      "reason": "An intervention changed a proxy. Resolve hidden-state ambiguity first."
+    },
+    {
+      "action": null,
+      "candidate": "a20",
+      "budget_best": "a20",
+      "target_met": false,
+      "gain": 0.2828244135162533,
+      "abstained": true,
+      "reason": "An intervention changed a proxy. Resolve hidden-state ambiguity first."
+    },
+    {
+      "action": null,
+      "candidate": "a07",
+      "budget_best": "a20",
+      "target_met": true,
+      "gain": 0.28411029412751343,
+      "abstained": true,
+      "reason": "An intervention changed a proxy. Resolve hidden-state ambiguity first."
+    }
+  ]
+}
